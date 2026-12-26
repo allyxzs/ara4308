@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="ARA 4308 Guide Brazilian Cinema">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14532d"/><stop offset="0.55" stop-color="#b45309"/><stop offset="1" stop-color="#1d4ed8"/></linearGradient></defs>
+  <rect width="1200" height="300" fill="url(#g)"/>
+  <text x="60" y="130" font-family="Arial, sans-serif" font-size="72" font-weight="700" fill="#ffffff">ARA 4308</text>
+  <text x="60" y="195" font-family="Arial, sans-serif" font-size="40" fill="#fef3c7">Guide · Brazilian Cinema</text>
+  <text x="60" y="245" font-family="Arial, sans-serif" font-size="24" fill="#e0f2fe">Crystal core · local-first · trilingual (EN/PT/ES)</text>
+</svg>
